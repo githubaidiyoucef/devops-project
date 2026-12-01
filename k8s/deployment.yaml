@@ -41,6 +41,7 @@ spec:
                 secretKeyRef:
                   name: scoreboard-admin
                   key: token
+            - { name: ERROR_RATE, value: "0.2" }
 
           startupProbe:
             httpGet:
