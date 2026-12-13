@@ -26,7 +26,7 @@ spec:
       containers:
         - name: app
 
-          image: ghcr.io/githubaidiyoucef/devops-project:80d5b8fec5a26d45c01635cadde7a62c732f0e3e
+          image: ghcr.io/githubaidiyoucef/devops-project@sha256:ceaece7fe905dd7ad7889e6d892abb5df225a0317af9202106beda757e662251  # commit af7caeaf6da5e3dab96a1c221758b77da61c32d1
 
           ports:
             - name: http
